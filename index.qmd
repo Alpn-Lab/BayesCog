@@ -85,18 +85,23 @@ You are free to use, copy, modify, and redistribute the material for any purpose
 If you use materials from this course in your work or research, please cite it as:
 
 ```tex
-Zhang, L., & Sohail, A. (2025, November 16). BayesCog: A freely available course in Bayesian statistics and hierarchical Bayesian modeling for psychological science. https://doi.org/10.31234/osf.io/ua5ng_v1
+Zhang, L., & Sohail, A. (2026). BayesCog: A freely available course in Bayesian statistics and hierarchical Bayesian modeling for psychological science. Journal of Open Source Education, 9(106), 376. https://doi.org/10.21105/jose.00376
 ```
 
 For BibTeX users:
 
 ```tex
-@online{ZhangSohail2025,
+@article{ZhangSohail2026,
     title = {BayesCog: A freely available course in Bayesian statistics and hierarchical Bayesian modeling for psychological science},
     author = {Zhang, Lei and Sohail, Aamir},
-    year = {2025},
-    publisher = {OSF},
-    doi = {10.31234/osf.io/ua5ng_v1}
+    journal = {Journal of Open Source Education},
+    year = {2026},
+    volume = {9},
+    number = {106},
+    pages = {376},
+    publisher = {The Open Journal},
+    doi = {10.21105/jose.00376},
+    url = {https://doi.org/10.21105/jose.00376}
 }
 ```
 
