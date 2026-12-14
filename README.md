@@ -1,5 +1,6 @@
 # BayesCog - Bayesian statistics and hierarchical Bayesian modeling for psychological science
 
+[![DOI](https://jose.theoj.org/papers/10.21105/jose.00376/status.svg)](https://doi.org/10.21105/jose.00376)
 ![Visitors](https://hitscounter.dev/api/hit?url=https%3A%2F%2Falpn-lab.github.io%2FBayesCog%2F&label=Visitors&icon=github&color=%23e35d6a&message=&style=flat&tz=Europe%2FLondon)
 [![GitHub contributors](https://img.shields.io/github/contributors/alpn-lab/BayesCog.svg)](https://github.com/alpn-lab/BayesCog/graphs/contributors)
 [![GitHub last commit](https://img.shields.io/github/last-commit/alpn-lab/BayesCog?color=orange&logo=github)](https://github.com/alpn-lab/BayesCog)
