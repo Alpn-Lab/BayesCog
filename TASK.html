@@ -451,6 +451,7 @@ window.Quarto = {
   </ul></li>
   <li><a href="#phase-c-work-in-progress-workshops" id="toc-phase-c-work-in-progress-workshops" class="nav-link" data-scroll-target="#phase-c-work-in-progress-workshops">Phase C — Work-in-progress workshops</a></li>
   <li><a href="#phase-d-repository-housekeeping" id="toc-phase-d-repository-housekeeping" class="nav-link" data-scroll-target="#phase-d-repository-housekeeping">Phase D — Repository housekeeping</a></li>
+  <li><a href="#awaiting-external" id="toc-awaiting-external" class="nav-link" data-scroll-target="#awaiting-external">Awaiting external</a></li>
   <li><a href="#phase-e-claude-infrastructure-this-setup-session" id="toc-phase-e-claude-infrastructure-this-setup-session" class="nav-link" data-scroll-target="#phase-e-claude-infrastructure-this-setup-session">Phase E — Claude infrastructure (this setup session)</a></li>
   <li><a href="#backlog-future-enhancements-from-paper-future-directions" id="toc-backlog-future-enhancements-from-paper-future-directions" class="nav-link" data-scroll-target="#backlog-future-enhancements-from-paper-future-directions">Backlog / future enhancements (from paper “Future Directions”)</a></li>
   </ul></li>
@@ -465,9 +466,10 @@ window.Quarto = {
 
 <section id="task.md-bayescog" class="level1">
 <h1>TASK.md — BayesCog</h1>
-<p>Task tracker. Status: ✅ done · 🔄 in progress · ⬜ planned · ❌ blocked. Last reviewed: 2026-06-16 (reviewer-response session 7).</p>
+<p>Task tracker. Status: ✅ done · 🔄 in progress · ⬜ planned · ❌ blocked. Last reviewed: 2026-06-21 (session 9 — Dependabot PRs merged, CI guard, branch protection; RESPONSE.md posted).</p>
 <blockquote class="blockquote">
-<p><strong>Session 7 status:</strong> ALL content reviewer tasks done; everything COMMITTED, working tree clean. New commits <code>ead8e36</code> (single-MIT relicense) + <code>d1bdcb5</code> (affiliations + paper prose + rebuilt PDFs) on <code>reviewer-responses</code> (after <code>7d73cc7</code> MIT note). License is now <strong>single MIT</strong> (dropped dual CC BY-SA + MIT). Both PDFs rebuilt + verified. RESPONSE.md gained a <code>*Files changed:*</code> line per response (user then live-edited it). APA initials KEPT (user choice). Workshop folders left as-is (10 tracked, 01–10; 11 untracked draft). <strong>Remaining work (housekeeping, all outward-facing, on user request):</strong> (a) merge <code>reviewer-responses</code> → <code>main</code>; (b) push → <code>quarto publish gh-pages</code>; (c) post <code>RESPONSE.md</code>, AFTER publish.</p>
+<p><strong>Session 9 status:</strong> Repo housekeeping while awaiting reviewers. <code>RESPONSE.md</code> <strong>POSTED</strong> to the review thread (user did it) → now <strong>AWAITING the reviewers’ reply</strong>. Merged 3 Dependabot PRs (squash, dependabot-authored: <code>93f4773</code>/<code>5834aec</code>/<code>90aee69</code>); added a <code>draft-pdf.yml</code> actor guard (<code>17a3281</code>) so future bot PRs go green; applied light branch protection to <code>main</code> (force-push + deletion blocked, no required PR/checks, admins bypass). No active tasks.</p>
+<p><strong>Session 8 status (prior):</strong> MERGED → PUSHED → PUBLISHED. <code>reviewer-responses</code> merged into <code>main</code> via <code>--no-ff</code> merge commit <code>478c6b0</code> (5 thematic commits preserved). 3 conflicts resolved (paper.pdf → ours; README auto-merge kept contributor row + license rewrite; probability.qmd → ours). CI auto-rebuilt <code>paper.pdf</code> (<code>f12ae5b</code>); <code>gh-pages</code> live (<code>6dfcc80</code>).</p>
 </blockquote>
 <hr>
 <section id="phase-a-core-course-content-workshops-19" class="level2">
@@ -537,9 +539,19 @@ window.Quarto = {
 <li>✅ Commit the MIT-note edit (<code>paper.md</code>+<code>paper_psyarxiv.md</code>) — committed <code>7d73cc7</code></li>
 <li>✅ <strong>Single-MIT relicense committed</strong> (<code>ead8e36</code>, session 7) — <code>LICENSE</code>→MIT, <code>LICENSE-MIT</code> deleted, README + <code>index.qmd</code> License sections rewritten; both papers’ Future Directions sentence → single MIT. Dual CC BY-SA + MIT dropped (user decision). <code>images/introduction/cc_by_sa.png</code> now orphaned (left on disk).</li>
 <li>✅ <strong>Affiliations + paper prose + rebuilt PDFs committed</strong> (<code>d1bdcb5</code>, session 7) — L.Z. affils 1–6, A.S. 1–3; 6 prose edits mirrored into psyarxiv; both PDFs rebuilt (inara + quarto pandoc) &amp; verified. APA initials KEPT.</li>
-<li>⬜ Merge <code>reviewer-responses</code> → <code>main</code> (<code>git checkout main &amp;&amp; git merge reviewer-responses</code>) when ready</li>
-<li>⬜ Push <code>main</code> + <code>quarto publish gh-pages</code> (outward-facing — user does NOT want to push yet; do on request)</li>
-<li>⬜ Post <code>RESPONSE.md</code> to reviewers — AFTER merge/publish so live site/paper reflect the responses</li>
+<li>✅ <strong>Merged <code>reviewer-responses</code> → <code>main</code></strong> (session 8) — <code>--no-ff</code> merge commit <code>478c6b0</code>; 3 conflicts resolved (paper.pdf → ours; README auto-merge kept contributor row + license rewrite; probability.qmd → ours).</li>
+<li>✅ <strong>Pushed <code>main</code> + <code>quarto publish gh-pages</code></strong> (session 8, user ran both) — CI auto-rebuilt <code>paper.pdf</code> (<code>f12ae5b</code>); <code>gh-pages</code> live (<code>6dfcc80</code>). Local <code>main</code> now 1 behind origin (CI auto-commit) → <code>git pull</code> to sync.</li>
+<li>✅ <strong>Dependabot config added</strong> (session 8, commit <code>da7c71d</code>) — <code>.github/dependabot.yml</code>, <code>github-actions</code> ecosystem only (weekly, assignee <code>sohaamir</code>, <code>ci:</code> prefix). Docker/pip/renv left untracked to protect reproducibility.</li>
+<li>✅ <strong>Post <code>RESPONSE.md</code> to reviewers</strong> — <strong>DONE (session 9, user posted it).</strong> Now awaiting the reviewers’ reply.</li>
+<li>✅ <strong>Merged 3 Dependabot PRs</strong> (session 9, squash + delete-branch, dependabot-authored): <code>93f4773</code> checkout 4→6 (#10), <code>5834aec</code> add-and-commit 9→10 (#11), <code>90aee69</code> upload-artifact 4→7 (#12). Also moved CI off the deprecated Node 20 runtime.</li>
+<li>✅ <strong>CI false-failure fix</strong> (session 9, <code>17a3281</code>): added <code>if: ${{ github.actor != 'dependabot[bot]' }}</code> to the <code>draft-pdf.yml</code> commit-back step. Root cause was Dependabot’s read-only <code>GITHUB_TOKEN</code> failing the auto-commit push.</li>
+<li>✅ <strong>Branch protection on <code>main</code></strong> (session 9): force-push + deletion blocked; no required PR/status-checks; no push restrictions; <code>enforce_admins=false</code>. Preserves the direct-push + bot-auto-commit workflow; protects citable history.</li>
+</ul>
+</section>
+<section id="awaiting-external" class="level2">
+<h2 class="anchored" data-anchor-id="awaiting-external">Awaiting external</h2>
+<ul>
+<li>⬜ <strong>Reviewers’ response</strong> to the posted <code>RESPONSE.md</code> — out of our hands; resume reviewer-revision work when it lands.</li>
 </ul>
 </section>
 <section id="phase-e-claude-infrastructure-this-setup-session" class="level2">
