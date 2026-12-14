@@ -1,0 +1,34 @@
+cff-version: "1.2.0"
+authors:
+- family-names: Zhang
+  given-names: Lei
+  orcid: "https://orcid.org/0000-0002-9586-595X"
+- family-names: Sohail
+  given-names: Aamir
+  orcid: "https://orcid.org/0009-0000-6584-4579"
+doi: 10.5281/zenodo.25154221
+message: If you use this software, please cite our article in the
+  Journal of Open Source Education.
+preferred-citation:
+  authors:
+  - family-names: Zhang
+    given-names: Lei
+    orcid: "https://orcid.org/0000-0002-9586-595X"
+  - family-names: Sohail
+    given-names: Aamir
+    orcid: "https://orcid.org/0009-0000-6584-4579"
+  date-published: 2026-12-14
+  doi: 10.21105/jose.00376
+  issn: 2577-3569
+  issue: 106
+  journal: Journal of Open Source Education
+  publisher:
+    name: Open Journals
+  start: 376
+  title: "BayesCog: A freely available course in Bayesian statistics and
+    hierarchical Bayesian modeling for psychological science"
+  type: article
+  url: "https://jose.theoj.org/papers/10.21105/jose.00376"
+  volume: 9
+title: "BayesCog: A freely available course in Bayesian statistics and
+  hierarchical Bayesian modeling for psychological science"
